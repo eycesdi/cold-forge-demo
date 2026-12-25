@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head><script>(function(){const P=["index.pck.0", "index.pck.1", "index.pck.2"],V="fe558dfb",F=window.fetch;window.fetch=function(u,o){if(String(u.url||u).split("?")[0].endsWith("index.pck"))
+	<head><script>(function(){const P=["index.pck.0", "index.pck.1", "index.pck.2"],V="61745227",F=window.fetch;window.fetch=function(u,o){if(String(u.url||u).split("?")[0].endsWith("index.pck"))
 return Promise.all(P.map(a=>F(a+"?"+V))).then(R=>{if(R.some(r=>!r.ok))return new Response(null,{status:404});let i=0,k=R.map(r=>r.body.getReader());
 return new Response(new ReadableStream({async pull(c){while(i<k.length){const{done,value}=await k[i].read();if(!done){c.enqueue(value);return}i++}c.close()}}))});return F.apply(this,arguments)}})()</script>
 		<meta charset="utf-8">
@@ -113,7 +113,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":116041488,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":120429136,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
